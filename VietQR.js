@@ -95,6 +95,7 @@ async function runGenerator() {
     const account = params.get('account');
     const amount = params.get('amount') || "";
     const content = params.get('content') || "";
+    const type = params.get('type')
     var bank = null;
 
     
@@ -126,6 +127,10 @@ async function runGenerator() {
     }
 
     const vietqr = new VietQR();
+    if('card' === type){
+        vietqr.serviceCode = '0208QRIBFTTC'
+    }
+    
     const qrString = vietqr
         .setBeneficiaryOrganization(bank.bin, account)
         .setTransactionAmount(amount)

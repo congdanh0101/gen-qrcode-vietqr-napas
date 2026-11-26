@@ -908,5 +908,19 @@
         "support": 0,
         "isTransfer": 0,
         "swift_code": "VIDPVNVX"
+    },
+    {
+        "id": 971101,
+        "name": "Công ty cổ phần ZION (Zalopay)",
+        "code": "zlp",
+        "bin": "971101",
+        "shortName": "zalopay",
+        "logo": "image_logo/PBVN.png",
+        "transferSupported": 0,
+        "lookupSupported": 0,
+        "short_name": "zalopay",
+        "support": 0,
+        "isTransfer": 0,
+        "swift_code": null
     }
 ]
